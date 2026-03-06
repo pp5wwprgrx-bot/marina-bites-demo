@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Marina Bites | Dubai Marina</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#0f172a;
+color:white;
+}
+
+/* HEADER */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:#020617;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-size:24px;
+font-weight:600;
+color:#38bdf8;
+}
+
+nav a{
+margin-left:25px;
+text-decoration:none;
+color:white;
+font-size:16px;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+/* HERO */
+
+.hero{
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:
+linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.8)),
+url("https://images.unsplash.com/photo-1559339352-11d035aa65de");
+background-size:cover;
+background-position:center;
+}
+
+.hero h1{
+font-size:50px;
+}
+
+.hero p{
+margin-top:15px;
+max-width:600px;
+font-size:18px;
+}
+
+.hero button{
+margin-top:25px;
+padding:14px 40px;
+background:#38bdf8;
+border:none;
+font-size:16px;
+cursor:pointer;
+border-radius:6px;
+}
+
+/* ABOUT */
+
+.about{
+padding:80px 10%;
+text-align:center;
+}
+
+.about h2{
+margin-bottom:20px;
+font-size:32px;
+}
+
+/* MENU */
+
+.menu{
+padding:80px 10%;
+background:#020617;
+}
+
+.menu h2{
+text-align:center;
+margin-bottom:50px;
+font-size:32px;
+}
+
+.menu-container{
+display:flex;
+flex-wrap:wrap;
+gap:30px;
+justify-content:center;
+}
+
+.menu-box{
+background:#0f172a;
+padding:30px;
+width:250px;
+border-radius:10px;
+transition:0.4s;
+}
+
+.menu-box:hover{
+transform:translateY(-10px) scale(1.05);
+box-shadow:0 10px 25px rgba(0,0,0,0.5);
+}
+
+.menu-box h3{
+color:#38bdf8;
+margin-bottom:10px;
+}
+
+/* GALLERY */
+
+.gallery{
+padding:80px 10%;
+text-align:center;
+}
+
+.gallery h2{
+margin-bottom:40px;
+}
+
+.gallery-container{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.gallery img{
+width:300px;
+border-radius:10px;
+transition:0.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.08);
+}
+
+/* RESERVATION */
+
+.reservation{
+padding:80px 10%;
+background:#020617;
+text-align:center;
+}
+
+.reservation h2{
+margin-bottom:30px;
+}
+
+form{
+max-width:500px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input,select{
+padding:12px;
+border:none;
+border-radius:5px;
+font-size:15px;
+}
+
+button.reserve{
+padding:12px;
+background:#38bdf8;
+border:none;
+font-size:16px;
+cursor:pointer;
+border-radius:5px;
+}
+
+/* CONTACT */
+
+.contact{
+padding:80px 10%;
+text-align:center;
+}
+
+.contact p{
+margin:8px 0;
+}
+
+/* FOOTER */
+
+footer{
+background:#000;
+text-align:center;
+padding:20px;
+font-size:14px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+}
+
+nav{
+margin-top:10px;
+}
+
+.hero h1{
+font-size:34px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Marina Bites</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#menu">Menu</a>
+<a href="#gallery">Gallery</a>
+<a href="#reservation">Reserve</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<h1>Fresh Seafood in Dubai Marina</h1>
+
+<p>Experience premium seafood and grilled dishes with a beautiful ocean-inspired atmosphere.</p>
+
+<button onclick="document.getElementById('reservation').scrollIntoView()">Book a Table</button>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about">
+
+<h2>About Marina Bites</h2>
+
+<p>
+Located in the heart of Dubai Marina, Marina Bites offers fresh seafood,
+premium grills and a relaxing ocean-themed dining experience.
+</p>
+
+</section>
+
+<!-- MENU -->
+
+<section class="menu" id="menu">
+
+<h2>Popular Dishes</h2>
+
+<div class="menu-container">
+
+<div class="menu-box">
+<h3>Grilled Lobster</h3>
+<p>Fresh lobster grilled with garlic butter.</p>
+</div>
+
+<div class="menu-box">
+<h3>Seafood Pasta</h3>
+<p>Italian pasta with shrimp and mussels.</p>
+</div>
+
+<div class="menu-box">
+<h3>Grilled Salmon</h3>
+<p>Atlantic salmon with lemon sauce.</p>
+</div>
+
+<div class="menu-box">
+<h3>Mixed Grill</h3>
+<p>Chicken, beef and seafood platter.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- GALLERY -->
+
+<section class="gallery" id="gallery">
+
+<h2>Restaurant Gallery</h2>
+
+<div class="gallery-container">
+
+<img src="https://images.unsplash.com/photo-1559847844-d721426d6edc">
+<img src="https://images.unsplash.com/photo-1544025162-d76694265947">
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4">
+
+</div>
+
+</section>
+
+<!-- RESERVATION -->
+
+<section class="reservation" id="reservation">
+
+<h2>Reserve a Table</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Email">
+
+<input type="tel" placeholder="Phone Number" required>
+
+<select>
+<option>Number of Guests</option>
+<option>1</option>
+<option>2</option>
+<option>3</option>
+<option>4</option>
+<option>5+</option>
+</select>
+
+<input type="date">
+
+<button class="reserve">Book Now</button>
+
+</form>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+<h2>Contact Us</h2>
+
+<p>📍 Dubai Marina, Dubai UAE</p>
+
+<p>📞 +971 50 123 4567</p>
+
+<p>✉ marinabites@email.com</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 Marina Bites | Demo by Shafi Digital Solutions</p>
+
+</footer>
+
+</body>
+</html>
